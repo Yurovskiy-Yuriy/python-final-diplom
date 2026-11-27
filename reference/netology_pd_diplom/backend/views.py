@@ -74,9 +74,7 @@ class RegisterAccount(APIView):
             "first_name",
             "last_name",
             "email",
-            "password",
-            "company",
-            "position",
+            "password"
         }.issubset(request.data):
             # проверяем пароль на сложность
             try:
